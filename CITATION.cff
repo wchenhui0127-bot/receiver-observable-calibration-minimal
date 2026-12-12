@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying research manuscript when referring to this work."
+title: "Receiver-Observable Calibration of Cooperative Trajectory Sets"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Chenhui
+  - family-names: Feng
+    given-names: Jianbo
